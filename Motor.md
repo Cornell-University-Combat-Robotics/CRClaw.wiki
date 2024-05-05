@@ -1,5 +1,5 @@
 ## Motor
-The motors move the claw around the claw machine, and should stop when they hit a limit switch. In the main method, there will be 4 separate motor objects which will be called separately (or together for diagonal) to move the claw.
+The motors move the claw around the claw machine, and should stop when they hit a limit switch. In the main method, there will be 3 separate motor objects (one for horizontal, one for vertical, and one for the claw) which can be called separately to move the claw.
 The constructor takes in parameters for step and direction pins (on the Raspberry Pi).
 
 move():
